@@ -1,0 +1,32 @@
+# Xcode user state and local builds
+.DS_Store
+.build/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/
+*.xcarchive/
+*.app/
+*.ipa
+*.dSYM/
+*.xcresult/
+*.xccheckout
+
+# Local signing and configuration
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.pem
+*.p8
+*.key
+*.xcconfig
+.env
+.env.*
+
+# Diagnostic exports
+*.log
+verification-*.txt
+verifier-status.txt
+Snapshots/
